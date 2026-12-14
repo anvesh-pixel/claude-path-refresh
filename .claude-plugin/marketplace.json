@@ -1,0 +1,16 @@
+{
+  "name": "claude-path-refresh",
+  "owner": {
+    "name": "anvesh-pixel"
+  },
+  "metadata": {
+    "description": "Windows: programs installed after Claude started (winget, choco, scoop, npm -g, pip) are found without restarting Claude. New PATH entries are merged into the session's PATH."
+  },
+  "plugins": [
+    {
+      "name": "path-refresh",
+      "source": "./",
+      "description": "Windows: programs installed after Claude started (winget, choco, scoop, npm -g, pip) are found without restarting Claude. New PATH entries are merged into the session's PATH."
+    }
+  ]
+}

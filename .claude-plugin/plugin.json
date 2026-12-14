@@ -1,0 +1,10 @@
+{
+  "name": "path-refresh",
+  "version": "0.1.0",
+  "description": "Windows: programs installed after Claude started (winget, choco, scoop, npm -g, pip) are found without restarting Claude. New PATH entries are merged into the session's PATH.",
+  "author": { "name": "anvesh-pixel" },
+  "repository": "https://github.com/anvesh-pixel/claude-path-refresh",
+  "license": "MIT",
+  "keywords": ["claude-code", "mod", "windows", "path", "winget"],
+  "types": "./types/index.d.ts"
+}
