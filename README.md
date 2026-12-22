@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/banner.svg" width="100%" alt="Path Refresh: finds newly installed programs without restarting Claude"></p>
+
 # path-refresh
 
 A [Claude Code](https://claude.com/claude-code) mod for Windows. Programs you install while Claude is running are found without restarting Claude.
@@ -60,3 +62,7 @@ claude --plugin-dir .
 ## License
 
 MIT
+
+---
+
+Made by [Anveshh](https://github.com/anvesh-pixel). See my other little helpers there.
